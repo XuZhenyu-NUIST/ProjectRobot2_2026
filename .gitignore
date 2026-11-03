@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Mu / micro:bit artefacts
+*.hex
+*.uf2
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local experiments
+scratch/
+*.log
